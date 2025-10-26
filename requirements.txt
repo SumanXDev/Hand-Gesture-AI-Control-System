@@ -1,0 +1,26 @@
+# Core dependencies for desktop gesture control# Core dependencies
+
+opencv-python==4.9.0.80opencv-python==4.9.0.80
+
+mediapipe==0.10.21mediapipe==0.10.21
+
+numpy==1.26.4numpy==1.26.4
+
+pyautogui
+
+screen-brightness-control# System control (Desktop only)
+
+pycawpyautogui==0.9.54
+
+comtypesscreen-brightness-control==0.24.2
+
+pyyamlpycaw==20240210
+
+
+# Web interface dependencies
+streamlit>=1.28.0
+Pillow>=10.0.0
+
+# Optional dependencies
+# PyYAML==6.0.1  # For YAML config support (future enhancement)
+# streamlit-webrtc>=0.47.0  # For real-time webcam (advanced)

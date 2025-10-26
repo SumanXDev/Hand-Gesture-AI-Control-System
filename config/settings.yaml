@@ -1,0 +1,29 @@
+# Configuration Settings
+# Copy this file to settings.yaml and customize as needed
+
+camera:
+  camera_index: 0
+  flip_frame: true
+  frame_width: 640
+  frame_height: 480
+
+hand_tracking:
+  min_detection_confidence: 0.7
+  min_tracking_confidence: 0.5
+  max_num_hands: 2
+
+gesture:
+  click_threshold: 25
+  pinch_min_distance: 20
+  pinch_max_distance: 200
+
+controller:
+  cursor_smoothing: 0.7
+  scroll_speed: 1
+  enable_volume: true
+  enable_brightness: true
+
+ui:
+  show_fps: true
+  show_landmarks: true
+  window_name: "AI Gesture Control System"
